@@ -2,6 +2,7 @@
 '.' Matches any single character.​​​​
 '*' Matches zero or more of the preceding element.
 Return a boolean indicating whether the matching covers the entire input string (not partial). */
+
 var isMatch = function (s, p) {
   function match(i, j) {
     if (j == p.length) return i === s.length;
